@@ -1,0 +1,27 @@
+# <domain> index
+
+Updated <local date and time with zone>.
+
+## Handoff
+
+- <use during rotation only; current scope, evidence and next executable action>
+
+## Waiting on user
+
+- <decision> | <why it matters> | <recommendation> | <thread link>
+
+## In flight
+
+- <project and outcome> | <owner and host> | <thread link> | <state, gate and next action>
+
+## Queued
+
+- <outcome> | <dependency or waiting condition>
+
+## Decided
+
+- <standing routing decision> | <source link>
+
+## Parked
+
+- <outcome> | <reason> | <restart condition and owner>

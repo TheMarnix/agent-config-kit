@@ -1,0 +1,20 @@
+[
+  {
+    "id": "O1",
+    "see": "Hours on the contact page",
+    "check": "Local browser shows the heading and the hours in the approved content note",
+    "priority": 1,
+    "owner": "builder",
+    "state": "todo",
+    "evidence": ""
+  },
+  {
+    "id": "O2",
+    "see": "Home page link opens the hours section",
+    "check": "Link checker passes and following the link reaches the heading",
+    "priority": 2,
+    "owner": "builder",
+    "state": "todo",
+    "evidence": ""
+  }
+]

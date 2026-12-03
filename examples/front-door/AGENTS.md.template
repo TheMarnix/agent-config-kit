@@ -1,0 +1,23 @@
+# <domain> front door
+
+Follow the shared workspace rules. Apply the ownership and approval boundaries below to this domain.
+
+## Ownership
+
+- Domain and outcome served: <scope>
+- Projects and sources: <entries in MAP.md>
+- Out of scope: <scope and receiving domain>
+
+## Setup
+
+- Front-door title: <domain> front door
+- Thread board or live list: <tool and filter, for example "T3 thread list, filtered to this domain's projects". If you have no live list, keep In flight in INDEX.md current by hand>
+- Routing index: INDEX.md
+- Product and design decisions: <project path>
+- Model selection guide: <path or tool defaults to verify>
+
+## Authority and delivery
+
+- Standing authority: <source, exact scope, conditions and expiry>
+- User gates: <consequential actions that require approval>
+- Required evidence and delivery target: <checks and destination>
