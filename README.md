@@ -42,6 +42,7 @@ guide/               twelve ideas for working with AI agents, and how to set the
 examples/models.md   optional model-roles table
 examples/front-door/ main agent, worker threads and routing index
 examples/nightly-run/ unattended run templates and a worked example
+examples/project-framework/ one project's decisions, checks and feedback
 docs/tools.md        where each tool reads from, multi-account setup
 tests/run.sh         installer tests
 ```
@@ -56,6 +57,7 @@ If you use an agent, point it at this repo. [AGENTS.md](AGENTS.md) tells it how 
 
 - [Front door](examples/front-door/README.md) gives one main agent responsibility for intake, worker assignments, tracking and closeout.
 - [Nightly run](examples/nightly-run/README.md) sets up an approved unattended run, from intake through recovery and the morning report.
+- [Project framework](examples/project-framework/README.md) explains how a framework differs from a skill, with templates for a design system and for staged work.
 - [Model roles](examples/models.md) shows one way to choose models for different jobs.
 
 Copy and adapt the examples you need in your own workspace.

@@ -29,6 +29,7 @@ Read the other files when a step needs them. Do not read the whole repo aloud.
 | Model roles | `examples/models.md` | A short `MODELS.md` exists with their own choices. |
 | Skills | `skills/` | They kept the skills that match work they already do, and removed the rest. |
 | Main thread | `guide/03-main-thread.md`, `examples/front-door/` | One pinned thread with an `INDEX.md` they understand. |
+| Project framework | `examples/project-framework/` | One of their projects has a page of decisions, each with a check. |
 | Overnight job | `guide/04-overnight-jobs.md`, `examples/nightly-run/` | One small job ran unattended and they reviewed it. |
 | The whole picture | `guide/05-blueprint.md` | Reference only. Nothing to install. |
 

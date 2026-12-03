@@ -67,11 +67,12 @@ A job that needs no decision from you can run overnight, and your morning become
 
 ### 7. Build systems that review, then fix the system
 
-Set up checks that an agent's work has to pass before it reaches you. When you still have to correct something, change the system so that correction doesn't come back.
+Set up checks that an agent's work has to pass before it reaches you. When you still have to correct something, change the system so that correction doesn't come back. A template for these frameworks is in `examples/project-framework/`.
 
-- On some projects a change goes through tests and independent reviewers before I check it myself.
-- I set the reviewers up at the start of a project, and they get better every cycle.
-- My corrections go into one rules file that every tool reads, so I don't say a thing twice.
+- I use few skills now. The models are good enough at general work. What they can't know is my standard for one project.
+- That standard lives in a framework inside the project. My design system is one: every rule has a check you can make on a screenshot, with my feedback logged behind it. My animation system is another, with a gate at each stage.
+- An agent builds from the framework, and a reviewer checks against it before I look. When I correct something, it becomes a rule, so I don't say it twice.
+- On some projects a change also goes through tests and independent reviewers before I check it myself.
 
 ### 8. Question everything
 
@@ -93,7 +94,7 @@ Judge the result itself, the way the person it's for will see it.
 Treat your own way of working as something to count and improve.
 
 - I had my corrections to my main agent counted and sorted by theme, then changed its rules to remove the biggest one.
-- My design system works the same way. My feedback is logged, and each rule that comes out of it has a check.
+- My frameworks keep a ledger of my feedback, so I can see which corrections keep repeating.
 - When a correction keeps coming back, I automate it. Some of those fixes run on a schedule.
 
 ## Keep it growing

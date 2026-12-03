@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Add a project-framework example: how a framework differs from a skill, with design-system and staged-production templates.
 - Add a guide to working with AI agents and an agent walkthrough (`AGENTS.md`).
 - Add front-door and nightly-run examples, an updated model guide and four workflow skills.
 - Install and uninstall OpenCode global rules.
