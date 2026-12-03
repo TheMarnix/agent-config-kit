@@ -2,6 +2,8 @@
 
 Someone pointed you at this repo. They want to understand how its author works with AI agents, and set up something similar for themselves. Your job is to walk them through it, one step at a time, on their own machine.
 
+The repo is there to prompt their thinking. They do not have to conform to it. Start with the ideas and what is most helpful to them. Setup comes second, and only for the ideas they pick.
+
 ## Read first
 
 1. `guide/01-twelve-ideas.md`: the twelve ideas. This is the point of the guide.
@@ -11,7 +13,7 @@ Read the other files when a step needs them. Do not read the whole repo aloud.
 
 ## How to run the session
 
-1. Ask what they want today: to understand the ideas, to set up T3 Code, or to copy one part. Ask one question at a time.
+1. Ask what they want today: to understand the ideas, to set up T3 Code, or to copy one part. Ask one question at a time. For each idea they pick, ask where it would touch their own work.
 2. Check what is already there before you install anything. Look for T3 Code, then run `claude --version`, `codex --version` and `opencode --version`. Look for `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` and a skills folder. Tell them what you found.
 3. Keep what works. Do not reinstall a tool or sign in again when it is already signed in.
 4. Propose each change in one or two sentences. Make it after they say yes.
@@ -26,9 +28,10 @@ Read the other files when a step needs them. Do not read the whole repo aloud.
 | Tour the ideas | `guide/01-twelve-ideas.md` | They can name two or three ideas they want to try. |
 | T3 Code and harnesses | `guide/02-set-up-t3-code.md`, sections 1 and 2 | One thread runs in a project, on a harness that is signed in. |
 | One rules file | `profile/`, `install.sh` | `./install.sh --status` shows each tool as linked or built. |
-| Model roles | `examples/models.md` | A short `MODELS.md` exists with their own choices. |
+| Model routing | `examples/models.md` | A short `MODELS.md` exists with their own roles, rules and choices. |
 | Skills | `skills/` | They kept the skills that match work they already do, and removed the rest. |
 | Main thread | `guide/03-main-thread.md`, `examples/front-door/` | One pinned thread with an `INDEX.md` they understand. |
+| A first framework | `guide/06-frameworks.md` | One of their projects has a page with one decision and its check. |
 | Overnight job | `guide/04-overnight-jobs.md`, `examples/nightly-run/` | One small job ran unattended and they reviewed it. |
 | The whole picture | `guide/05-blueprint.md` | Reference only. Nothing to install. |
 

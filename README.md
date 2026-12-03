@@ -39,7 +39,7 @@ skills/              one folder per skill, each with a SKILL.md
 skills/_template/    copy this to start a new skill (not installed)
 AGENTS.md            for an agent: how to walk someone through this repo
 guide/               twelve ideas for working with AI agents, and how to set them up
-examples/models.md   optional model-roles table
+examples/models.md   how I route work: model roles, rules and usage
 examples/front-door/ main agent, worker threads and routing index
 examples/nightly-run/ unattended run templates and a worked example
 docs/tools.md        where each tool reads from, multi-account setup
@@ -48,7 +48,7 @@ tests/run.sh         installer tests
 
 ## Guide
 
-[guide/](guide/01-twelve-ideas.md) is how I work with AI agents: twelve ideas, then how to set up T3 Code, a main thread and overnight jobs. Nothing in it needs the installer.
+[guide/](guide/01-twelve-ideas.md) is how I work with AI agents: twelve ideas, then how to set up T3 Code, a main thread and overnight jobs, and [how I make frameworks](guide/06-frameworks.md). They are ideas to prompt your own thinking. You don't have to conform to any of it. Nothing in it needs the installer.
 
 If you use an agent, point it at this repo. [AGENTS.md](AGENTS.md) tells it how to walk you through the setup on your own machine, one step at a time.
 
@@ -56,7 +56,7 @@ If you use an agent, point it at this repo. [AGENTS.md](AGENTS.md) tells it how 
 
 - [Front door](examples/front-door/README.md) gives one main agent responsibility for intake, worker assignments, tracking and closeout.
 - [Nightly run](examples/nightly-run/README.md) sets up an approved unattended run, from intake through recovery and the morning report.
-- [Model roles](examples/models.md) shows one way to choose models for different jobs.
+- [Routing](examples/models.md) is how I decide which model does which job, which account it runs on, and how I keep that current.
 
 Copy and adapt the examples you need in your own workspace.
 

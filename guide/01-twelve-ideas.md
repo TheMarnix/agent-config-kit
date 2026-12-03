@@ -2,7 +2,7 @@
 
 - I think the main skill is figuring out long-running work that doesn't need you, and building systems so you can do more of it.
 - These are twelve ideas I use to get there. They come from a few different projects, and they carry over to any job.
-- They're ideas to think on. Where I have a framework behind one, I've said where it is in this repo.
+- They're ideas to think on. Where part of one is in this repo, I've said where.
 
 ## T3 Code is where I run everything
 
@@ -67,11 +67,12 @@ A job that needs no decision from you can run overnight, and your morning become
 
 ### 7. Build systems that review, then fix the system
 
-Set up checks that an agent's work has to pass before it reaches you. When you still have to correct something, change the system so that correction doesn't come back.
+Set up checks that an agent's work has to pass before it reaches you. When you still have to correct something, change the system so that correction doesn't come back. How I build one is at the end of this page, with more in `guide/06-frameworks.md`.
 
-- On some projects a change goes through tests and independent reviewers before I check it myself.
-- I set the reviewers up at the start of a project, and they get better every cycle.
-- My corrections go into one rules file that every tool reads, so I don't say a thing twice.
+- I use few skills now. The models are good enough at general work. What they can't know is my standard for one project.
+- That standard lives in a framework inside the project. My design system is one: every rule has a check you can make on a screenshot, with my feedback logged behind it. My animation system is another, with a gate at each stage.
+- An agent builds from the framework, and a reviewer checks against it before I look. When I correct something, it becomes a rule, so I don't say it twice.
+- On some projects a change also goes through tests and independent reviewers before I check it myself.
 
 ### 8. Question everything
 
@@ -93,7 +94,7 @@ Judge the result itself, the way the person it's for will see it.
 Treat your own way of working as something to count and improve.
 
 - I had my corrections to my main agent counted and sorted by theme, then changed its rules to remove the biggest one.
-- My design system works the same way. My feedback is logged, and each rule that comes out of it has a check.
+- My frameworks keep a ledger of my feedback, so I can see which corrections keep repeating.
 - When a correction keeps coming back, I automate it. Some of those fixes run on a schedule.
 
 ## Keep it growing
@@ -112,3 +113,16 @@ Tools and models change fast, and it's hard to predict what will be possible nex
 - It's easy to believe you're already working at full pace. Things keep getting faster.
 - I follow tech news and people who show how they actually work. Most of what I try starts with seeing someone else do it.
 - There's always more to learn, and keeping up is the only way forward.
+
+## How I build a framework
+
+Idea 7 says my standard for a project lives in a framework. This is how I make one and what I do with it. You don't have to copy it.
+
+1. I start by reacting to real work. What I say about a rough version gets logged with the date.
+2. When a correction matters or comes up twice, it becomes a rule. Each rule gets a check someone can make by looking, or a script.
+3. I keep the examples I accepted and the directions I rejected, with the reason.
+4. Every brief points at the framework. The agent that builds reads my latest feedback, the rules and the accepted examples first.
+5. A separate agent checks the work against the rules before I see it. An old fault that comes back blocks delivery.
+6. Where a review is expensive, I add a gate. I approve one cheap sample before the full build starts.
+7. It all lives in the project's files, so any agent on any model can pick it up cold.
+8. I count what repeats in the feedback log, then fix the rule or the check.
