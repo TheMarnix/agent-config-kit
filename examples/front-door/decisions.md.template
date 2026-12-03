@@ -1,0 +1,13 @@
+# <project> decisions
+
+Record lasting choices in the project that owns them. Link evidence and approval. Add a new entry when a choice is superseded.
+
+## <decision title>
+
+- Date and status: <date; proposed, accepted or superseded>
+- Context: <why a choice was needed>
+- Decision and scope: <what was agreed and where it applies>
+- Reason: <tradeoff that settled it>
+- Consequence: <what changes for future work>
+- Evidence and authority: <source links>
+- Supersedes: <earlier entry, if any>

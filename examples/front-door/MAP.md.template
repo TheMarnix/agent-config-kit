@@ -1,0 +1,15 @@
+# Workspace map
+
+Keep this map private when filled in. Update it when the live workspace changes.
+
+| Domain | Owner | Project root | Source of truth | Thread project |
+| --- | --- | --- | --- | --- |
+| <domain> | <front-door thread link> | <local project path> | <repo or document link> | <project name> |
+
+| Execution host | Suitable work | Availability and limits | Access route |
+| --- | --- | --- | --- |
+| <machine-a> | <build, review or other lane> | <constraints> | <approved tool or connector> |
+
+- Decision records: <links by project>
+- Live review and release evidence: <sources and visibility>
+- Cross-domain requests: <destination if none of the rows apply>

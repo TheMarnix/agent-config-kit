@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add a guide to working with AI agents and an agent walkthrough (`AGENTS.md`).
+- Add front-door and nightly-run examples, an updated model guide and four workflow skills.
 - Install and uninstall OpenCode global rules.
 - Report profile installation status, including stale built Claude profiles.
 
