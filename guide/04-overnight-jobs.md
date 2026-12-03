@@ -26,7 +26,7 @@ Once single jobs work, a run with several workers needs more structure. Mine is 
 | Sweep | A scripted check on a schedule. It starts a model only when something has failed. |
 | Morning report | Each outcome marked against the original list, with proof. |
 
-Two skills sit beside it. `session-control` picks the shape of a long job and keeps approved work moving without stopping to ask. `fleet` places work on the right machine.
+One skill sits beside it. `session-control` picks the shape of a long job and keeps approved work moving without stopping to ask.
 
 ## Next morning
 

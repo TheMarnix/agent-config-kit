@@ -62,20 +62,13 @@ Copy and adapt the examples you need in your own workspace.
 
 ## Skills
 
+I use few skills now. The models handle most general work without one. These are the ones that still earn their place, plus two small examples.
+
 | Skill | When to load |
 | --- | --- |
-| [article-workflow](skills/article-workflow/SKILL.md) | Plan, draft or review an educational article or guide. |
 | [browser-work](skills/browser-work/SKILL.md) | Choose or verify a browser session before using it. |
-| [fleet](skills/fleet/SKILL.md) | Place jobs across machines or prepare an unattended run. |
 | [document-style](skills/document-style/SKILL.md) | Write a report, plan, brief or spec for a reader. |
-| [my-voice](skills/my-voice/SKILL.md) | Build or apply a personal voice guide from your own writing. |
-| [outbound-check](skills/outbound-check/SKILL.md) | Check a draft before calling it ready or sending it. |
 | [session-control](skills/session-control/SKILL.md) | Run work that needs several attempts, owners or checkpoints. |
-| [research](skills/research/SKILL.md) | Investigate a question that needs several sources. |
-| [handoff](skills/handoff/SKILL.md) | Move approved work into a fresh session. |
-| [t3-board](skills/t3-board/SKILL.md) | Refresh the state of open T3 Code threads. |
-| [x](skills/x/SKILL.md) | Investigate public posts or a linked thread on X. |
-| [thinking-partner](skills/thinking-partner/SKILL.md) | Challenge a decision or test a plan for blind spots. |
 | [review-surface](skills/review-surface/SKILL.md) | Gather the decisions and finished work the user needs to review. |
 | [writing-style](skills/writing-style/SKILL.md) | Write or revise a document a person will read. |
 | [code-review](skills/code-review/SKILL.md) | Review a code change before it merges. |
@@ -85,6 +78,7 @@ Copy and adapt the examples you need in your own workspace.
 | Item | Reason |
 | --- | --- |
 | Machine storage rules | Depend on the host and available capacity. |
+| Voice, outreach, article and machine-placement skills | Personal, or tied to one setup. |
 | Product-specific review and writing skills | Depend on product decisions and style guides. |
 | History search | Depends on private session records. |
 | Usage reports | Depend on local tools and provider accounts. |

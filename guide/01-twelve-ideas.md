@@ -60,7 +60,7 @@ Start a thread for each job, so you're never sitting around waiting for one agen
 A job that needs no decision from you can run overnight, and your morning becomes review. My framework for this is in `examples/nightly-run/`.
 
 - What works for me: a numbered list of outcomes with a check for each, tests before anything merges, and a morning report against the list.
-- Some of my projects run this way for weeks, mostly while I'm doing other things. It still takes real effort from me, but I get far more out of my time, and I keep tuning how it runs.
+- One of my projects has run this way for more than a month, mostly while I'm doing other things. It still requires effort, but I get far more out of my time, and I keep tuning how it runs.
 - You won't get it right the first time. Each run shows you what to fix, and getting better at it is your own skill.
 
 ## Close the loop
